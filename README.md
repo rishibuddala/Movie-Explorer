@@ -8,7 +8,7 @@ A modern web application for discovering, exploring, and saving your favorite mo
 
 ## 🌐 Live Demo
 
-**[View Live App](movieexplorer-one.vercel.app)**
+**[View Live App](https://movieexplorer-one.vercel.app)**
 
 ## ✨ Features
 
